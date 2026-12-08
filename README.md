@@ -1,3 +1,6 @@
+<img src="assets/banner.png" alt="Banner Gojo Satoru" width="100%">
+
+ 
  Estudante de Sistemas de Informação
 
 
