@@ -56,4 +56,4 @@ Me tornar desenvolvedor e evoluir em engenharia de software.
 
 ## Contato
 
-[LinkedIn: Rafael Farias](https://www.linkedin.com/in/rafael-farias-52230735a)
+[LinkedIn](https://www.linkedin.com/in/rafael-farias-52230735a)
