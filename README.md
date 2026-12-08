@@ -7,7 +7,7 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>🛡️ <a href="https://github.com/Tsukiii3/PhisGuard">PhishGuard</a></h3>
+      <h3><a href="https://github.com/Tsukiii3/PhisGuard">PhishGuard</a></h3>
       <p>Análise de e-mails com Spring Boot e APIs externas.</p>
       <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white" alt="Java">
       <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
