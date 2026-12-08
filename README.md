@@ -1,10 +1,8 @@
 <img src="assets/banner_gojo_satoru_by_merise_mrs_di8vjd4-fullview.jpg" alt="Banner Gojo Satoru" width="100%">
 
- 
- Estudante de Sistemas de Informação
-
-
 ---
+
+ Estudante de Sistemas de Informação
 
 ##  Tecnologias
 
