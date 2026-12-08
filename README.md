@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Banner Gojo Satoru" width="100%">
+<img src="assets/banner_gojo_satoru_by_merise_mrs_di8vjd4-fullview.jpg" alt="Banner Gojo Satoru" width="100%">
 
  
  Estudante de Sistemas de Informação
